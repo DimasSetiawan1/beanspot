@@ -1,0 +1,385 @@
+/* ==========================
+   BEANSPOT SYSTEM CSS
+   Tema Coffee Brown
+========================== */
+
+
+/* BODY */
+
+body {
+
+    background-color: #F3E5D0;
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+
+}
+
+
+/* ==========================
+   SIDEBAR
+========================== */
+
+
+#sidebar {
+
+    width: 250px;
+    height: 100vh;
+    background-color: #6F4E37;
+
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    transition: 0.3s;
+
+    z-index: 999;
+
+}
+
+
+
+#sidebar.hide {
+
+    left: -250px;
+
+}
+
+
+
+.sidebar-header {
+
+    padding: 20px;
+    text-align: center;
+    color: white;
+
+}
+
+
+
+.sidebar-header h4 {
+
+    font-weight: bold;
+    margin-top: 15px;
+
+}
+
+
+
+/* Tombol menu */
+
+#toggleSidebar {
+
+    background-color: #FFF8F0;
+
+    color: #6F4E37;
+
+    border: none;
+
+    border-radius: 10px;
+
+    padding: 8px 15px;
+
+    cursor: pointer;
+
+    font-size: 20px;
+
+}
+
+
+
+
+
+/* MENU SIDEBAR */
+
+.menu {
+
+    list-style: none;
+
+    padding: 0;
+
+    margin-top: 20px;
+
+}
+
+
+
+.menu li a {
+
+    display: block;
+
+    padding: 13px 20px;
+
+    color: white;
+
+    text-decoration: none;
+
+    font-size: 15px;
+
+}
+
+
+
+.menu li a:hover {
+
+    background-color: #8B5E3C;
+
+    color: white;
+
+}
+
+
+
+/* ==========================
+   AREA KONTEN
+========================== */
+
+
+.main-content {
+
+    margin-left: 250px;
+
+    padding: 25px;
+
+    transition: 0.3s;
+
+}
+
+
+
+.main-content.full {
+
+    margin-left: 0;
+
+}
+
+
+
+
+/* ==========================
+   CARD
+========================== */
+
+
+.card {
+
+    background-color: white;
+
+    border-radius: 15px;
+
+    border: none;
+
+    box-shadow: 
+    0 5px 15px rgba(0,0,0,0.1);
+
+    padding: 20px;
+
+}
+
+
+
+
+
+/* ==========================
+   JUDUL
+========================== */
+
+
+h1,
+h2,
+h3,
+h4 {
+
+    color: #6F4E37;
+
+    font-weight: bold;
+
+}
+
+
+
+
+
+/* ==========================
+   TABLE
+========================== */
+
+
+.table {
+
+    background-color: white;
+
+    border-radius: 10px;
+
+    overflow: hidden;
+
+}
+
+
+
+.table thead {
+
+    background-color: #6F4E37;
+
+    color: white;
+
+}
+
+
+
+.table tbody tr:hover {
+
+    background-color: #F3E5D0;
+
+}
+
+
+
+
+
+/* ==========================
+   BUTTON
+========================== */
+
+
+.btn-primary {
+
+    background-color: #6F4E37;
+
+    border-color: #6F4E37;
+
+}
+
+
+
+.btn-primary:hover {
+
+
+    background-color: #8B5E3C;
+
+    border-color: #8B5E3C;
+
+
+}
+
+
+
+.btn-success {
+
+    background-color: #8B5E3C;
+
+    border-color: #8B5E3C;
+
+}
+
+
+
+.btn-warning {
+
+    background-color: #C19A6B;
+
+    border-color: #C19A6B;
+
+}
+
+
+
+.btn-danger {
+
+    background-color: #8B0000;
+
+    border-color: #8B0000;
+
+}
+
+
+
+
+
+/* ==========================
+   FORM INPUT
+========================== */
+
+
+.form-control {
+
+    border-radius: 10px;
+
+    border: 1px solid #C19A6B;
+
+}
+
+
+
+.form-control:focus {
+
+    border-color: #6F4E37;
+
+    box-shadow: 0 0 5px #C19A6B;
+
+}
+
+
+
+
+
+/* ==========================
+   DASHBOARD BOX
+========================== */
+
+
+.dashboard-box {
+
+    background-color: white;
+
+    border-radius: 15px;
+
+    padding: 20px;
+
+    box-shadow:
+    0 5px 15px rgba(0,0,0,0.1);
+
+}
+
+
+
+.dashboard-box h5 {
+
+    color:#6F4E37;
+
+}
+
+
+
+
+
+/* ==========================
+   RESPONSIVE
+========================== */
+
+
+@media(max-width:768px){
+
+
+#sidebar{
+
+left:-250px;
+
+}
+
+
+#sidebar.active{
+
+left:0;
+
+}
+
+
+.main-content{
+
+margin-left:0;
+
+}
+
+
+}

@@ -2,8 +2,8 @@
 
 $koneksi = mysqli_connect(
     "localhost",
-    "root",
-    "",
+    "cipeh",
+    "Sxbphhtixplpc1!",
     "db_beanspot"
 );
 
